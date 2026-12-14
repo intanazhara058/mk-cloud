@@ -2,7 +2,7 @@ cat << 'EOF' > frontend/src/services/api.js
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://mk-cloud-production-4b24a95b.up.railway.app"
+  baseURL: "mk-cloud-kv0wbuwbg-intan-azhara.vercel.app"
 });
 
 export default api;
